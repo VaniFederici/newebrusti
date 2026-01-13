@@ -1,0 +1,260 @@
+/* FUENTE */
+@font-face {
+  font-family: BebasNeue;
+  src: url("../fonts/bebasneue-regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* BASE */
+:root {
+  --black: #000;
+  --white: #fff;
+  --text-dark: #1b1f23;
+  --text-mid: #2b2f33;
+}
+
+html,
+body {
+  overflow-x: hidden;
+}
+body {
+  font-family: BebasNeue, sans-serif;
+  background-color: var(--black);
+  color: var(--white);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.brand {
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.nav-link {
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.9;
+}
+
+.nav-link:hover {
+  opacity: 1;
+}
+
+.section-title {
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+/* HERO */
+.hero-white {
+  background-color: var(--white);
+  color: var(--text-dark);
+}
+
+.hero-left {
+  min-height: 520px;
+  padding: 3.5rem 3rem;
+}
+
+.hero-right {
+  min-height: 520px;
+  padding: 0;
+}
+
+.hero-text-wrap {
+  width: 100%;
+}
+
+.hero-title {
+  font-size: 15rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 0.9;
+}
+
+.hero-subtitle {
+  margin-top: 3.2rem;
+  font-size: 6.4rem;
+ 
+  text-transform: uppercase;
+  color: var(--text-mid);
+}
+
+.hero-image {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+/* ABOUT */
+.section-about p {
+  font-size: 1.2rem;
+  letter-spacing: 0.03em;
+  line-height: 1.7;
+  opacity: 0.95;
+}
+
+.about-image {
+  width: 100%;
+  border-radius: 8px;
+}
+
+/* MUSIC */
+.set-image {
+  width: 100%;
+  border-radius: 10px;
+  transition: transform 220ms ease, opacity 220ms ease;
+}
+
+.set-card:hover .set-image {
+  transform: scale(1.01);
+  opacity: 0.95;
+}
+
+/* VENUES */
+.venues-container {
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+.venues-title {
+  margin-bottom: 2rem;
+  font-size: 2.2rem;
+  letter-spacing: 0.22em;
+}
+
+.venues-list-wrap {
+  max-height: 520px;
+  overflow: auto;
+  padding-right: 0.8rem;
+}
+
+.venues-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.venues-list li {
+  padding: 0.9rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  font-size: 1.15rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  opacity: 0.95;
+}
+
+.venues-photo {
+  width: 100%;
+  height: 520px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.venues-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+
+/* PHOTOS */
+.section-photos {
+  background-color: #000;
+  padding-top: 50px;
+}
+
+.photo-center {
+  max-width: 100%;
+  height: auto;
+  display: inline-block;
+}
+/* FOOTER */
+.site-footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.social-link {
+  font-size: 1.8rem;
+  opacity: 0.9;
+  transition: opacity 200ms ease, transform 200ms ease;
+}
+
+.social-link:hover {
+  opacity: 1;
+  transform: translateY(-2px);
+}
+
+.footer-small {
+  opacity: 0.7;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .hero-left,
+  .hero-right {
+    min-height: auto;
+  }
+
+  .hero-left {
+    padding: 3rem 1.5rem;
+  }
+
+  .hero-title {
+    font-size: 4.2rem;
+  }
+
+  .hero-subtitle {
+    margin-top: 2rem;
+    font-size: 1.8rem;
+  }
+
+  .hero-right {
+    padding: 0 1.5rem 2rem 1.5rem;
+    justify-content: center;
+  }
+
+  .hero-image {
+    max-width: 520px;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-title {
+    font-size: 3.4rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.5rem;
+    letter-spacing: 0.38em;
+  }
+
+  .section-about p {
+    font-size: 1.05rem;
+  }
+ .venues-grid {
+    min-height: auto;
+  }
+
+  .venues-inner {
+    padding: 3rem 1.5rem;
+  }
+
+  .venues-list-wrap {
+    max-height: 420px;
+  }
+
+  .venues-right {
+    height: 420px;
+  }
+  
+}
